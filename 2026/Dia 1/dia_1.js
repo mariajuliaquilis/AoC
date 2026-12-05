@@ -1,9 +1,10 @@
+const fs = require('fs');
+
 function dia_1() {
-    const fs = require('fs');
     const valores = fs.readFileSync("input2.txt", "utf8").trim().split("\r\n");
     const diccionario = new Map();
     
-    for(valor of valores){
+    for(const valor of valores){
         cantidad = valores.filter((item)=> item === valor).length
         diccionario.set(valor, cantidad)
     }
@@ -16,11 +17,11 @@ function dia_1() {
     let resultado_parte_1 = 1
     let resultado_parte_2 = 1
 
-    for(clave of primerasTresClaves){
+    for(const clave of primerasTresClaves){
         resultado_parte_1*=clave;
     }
 
-    for(clave of ultimasTresClaves){
+    for(const clave of ultimasTresClaves){
         resultado_parte_2*=clave;
     }
 
