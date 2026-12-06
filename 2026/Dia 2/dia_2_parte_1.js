@@ -25,8 +25,8 @@ function proxima_letra(letra){
     return proxima_posicion;
 }
 
-function dia_2() {
-    const programa = fs.readFileSync("programa2.txt", "utf8").trim();
+function dia_2_parte_1() {
+    const programa = fs.readFileSync("input.txt", "utf8").trim();
     let distancia = 0;
     let distancia_total = 0;
     let posicion_actual = "r";
@@ -43,4 +43,4 @@ function dia_2() {
     console.log(distancia_total);
 } 
 
-dia_2();
+dia_2_parte_1();
